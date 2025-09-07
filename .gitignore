@@ -1,0 +1,20 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.venv/
+env/
+venv/
+
+# Logs
+*.log
+
+# PHP temporales
+*.cache
+*.session
