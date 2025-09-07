@@ -1,0 +1,202 @@
+﻿CustomerID,CP,Ciudad,Provincia,ComunidadAutonoma
+CUST-0001,47001,Valladolid,Valladolid,Castilla y León
+CUST-0002,44001,Teruel,Teruel,Aragón
+CUST-0003,28059,Madrid,Madrid,Comunidad de Madrid
+CUST-0004,28021,Madrid,Madrid,Comunidad de Madrid
+CUST-0005,16034,Calatayud,Zaragoza,Aragón
+CUST-0006,43686,Cádiz,Cádiz,Andalucía
+CUST-0007,17420,Coruña,Coruña,Galicia
+CUST-0008,42005,Coruña,Coruña,Galicia
+CUST-0009,49672,Dos Hermanas,Sevilla,Andalucía
+CUST-0010,27044,Lugo,Lugo,Galicia
+CUST-0011,50002,Zaragoza,Zaragoza,Aragón
+CUST-0012,28061,Madrid,Madrid,Comunidad de Madrid
+CUST-0013,21779,Salamanca,Salamanca,Castilla y León
+CUST-0014,46292,Alcalá de Guadaira,Sevilla,Andalucía
+CUST-0015,26222,Salamanca,Salamanca,Castilla y León
+CUST-0016,47002,Valladolid,Valladolid,Castilla y León
+CUST-0017,20670,León,León,Castilla y León
+CUST-0018,23753,León,León,Castilla y León
+CUST-0019,39328,León,León,Castilla y León
+CUST-0020,49834,Utebo,Zaragoza,Aragón
+CUST-0021,44004,Teruel,Teruel,Aragón
+CUST-0022,17217,Alcalá de Henares,Madrid,Comunidad de Madrid
+CUST-0023,21309,Alcalá de Henares,Madrid,Comunidad de Madrid
+CUST-0024,41001,Sevilla,Sevilla,Andalucía
+CUST-0025,18009,Granada,Granada,Andalucía
+CUST-0026,18019,Granada,Granada,Andalucía
+CUST-0027,29017,Málaga,Málaga,Andalucía
+CUST-0028,36860,Coruña,Coruña,Galicia
+CUST-0029,24765,Salamanca,Salamanca,Castilla y León
+CUST-0030,30678,Cádiz,Cádiz,Andalucía
+CUST-0031,30003,Murcia,Murcia,Región de Murcia
+CUST-0032,15001,Salamanca,Salamanca,Castilla y León
+CUST-0033,36144,Hospitalet de Llobregat,Barcelona,Cataluña
+CUST-0034,52104,Bilbao,Bilbao,Pa’s Vasco
+CUST-0035,25427,Almería,Almería,Andalucía
+CUST-0036,16088,León,León,Castilla y León
+CUST-0037,26545,Almería,Almería,Andalucía
+CUST-0038,44002,Teruel,Teruel,Aragón
+CUST-0039,16335,Lugo,Lugo,Galicia
+CUST-0040,52433,Lugo,Lugo,Galicia
+CUST-0041,50017,Zaragoza,Zaragoza,Aragón
+CUST-0042,47416,León,León,Castilla y León
+CUST-0043,30008,Murcia,Murcia,Región de Murcia
+CUST-0044,30009,Murcia,Murcia,Región de Murcia
+CUST-0045,25240,Hospitalet de Llobregat,Barcelona,Cataluña
+CUST-0046,29371,Utebo,Zaragoza,Aragón
+CUST-0047,46251,Hospitalet de Llobregat,Barcelona,Cataluña
+CUST-0048,42679,Coruña,Coruña,Galicia
+CUST-0049,21673,Lugo,Lugo,Galicia
+CUST-0050,30003,Murcia,Murcia,Región de Murcia
+CUST-0051,11179,Almería,Almería,Andalucía
+CUST-0052,19738,Burgos,Burgos,Castilla y León
+CUST-0053,34382,Bilbao,Bilbao,Pa’s Vasco
+CUST-0054,44104,León,León,Castilla y León
+CUST-0055,44006,Teruel,Teruel,Aragón
+CUST-0056,47009,Valladolid,Valladolid,Castilla y León
+CUST-0057,23339,León,León,Castilla y León
+CUST-0058,8033,Barcelona,Barcelona,Cataluña
+CUST-0059,41003,Sevilla,Sevilla,Andalucía
+CUST-0060,12157,Bilbao,Bilbao,Pa’s Vasco
+CUST-0061,29355,Burgos,Burgos,Castilla y León
+CUST-0062,44006,Teruel,Teruel,Aragón
+CUST-0063,31368,Almería,Almería,Andalucía
+CUST-0064,30010,Murcia,Murcia,Región de Murcia
+CUST-0065,47020,Valladolid,Valladolid,Castilla y León
+CUST-0066,34258,Badalona,Barcelona,Cataluña
+CUST-0067,23337,Almería,Almería,Andalucía
+CUST-0068,52888,Lugo,Lugo,Galicia
+CUST-0069,44010,Teruel,Teruel,Aragón
+CUST-0070,47410,Lugo,Lugo,Galicia
+CUST-0071,41947,Badalona,Barcelona,Cataluña
+CUST-0072,18018,Granada,Granada,Andalucía
+CUST-0073,19706,Almería,Almería,Andalucía
+CUST-0074,11902,Lugo,Lugo,Galicia
+CUST-0075,26049,Lugo,Lugo,Galicia
+CUST-0076,43787,Coruña,Coruña,Galicia
+CUST-0077,22507,Móstoles,Madrid,Comunidad de Madrid
+CUST-0078,47002,Valladolid,Valladolid,Castilla y León
+CUST-0079,18020,Granada,Granada,Andalucía
+CUST-0080,52251,Utebo,Zaragoza,Aragón
+CUST-0081,47008,Valladolid,Valladolid,Castilla y León
+CUST-0082,35169,León,León,Castilla y León
+CUST-0083,47002,Valladolid,Valladolid,Castilla y León
+CUST-0084,43449,Dos Hermanas,Sevilla,Andalucía
+CUST-0085,50010,Zaragoza,Zaragoza,Aragón
+CUST-0086,18952,Utebo,Zaragoza,Aragón
+CUST-0087,49456,Burgos,Burgos,Castilla y León
+CUST-0088,40850,Bilbao,Bilbao,Pa’s Vasco
+CUST-0089,46718,Torrent,Valencia,Comunitat Valenciana
+CUST-0090,18033,Coruña,Coruña,Galicia
+CUST-0091,31032,Móstoles,Madrid,Comunidad de Madrid
+CUST-0092,17956,Burgos,Burgos,Castilla y León
+CUST-0093,47020,Valladolid,Valladolid,Castilla y León
+CUST-0094,21954,Burgos,Burgos,Castilla y León
+CUST-0095,30008,Murcia,Murcia,Región de Murcia
+CUST-0096,26181,Estepona,Málaga,Andalucía
+CUST-0097,46765,Almería,Almería,Andalucía
+CUST-0098,44009,Teruel,Teruel,Aragón
+CUST-0099,43507,León,León,Castilla y León
+CUST-0100,46018,Valencia,Valencia,Comunitat Valenciana
+CUST-0101,51644,Hospitalet de Llobregat,Barcelona,Cataluña
+CUST-0102,20542,Cádiz,Cádiz,Andalucía
+CUST-0103,42423,Coruña,Coruña,Galicia
+CUST-0104,17987,Salamanca,Salamanca,Castilla y León
+CUST-0105,33263,Almería,Almería,Andalucía
+CUST-0106,16115,Alcalá de Guadaira,Sevilla,Andalucía
+CUST-0107,28058,Madrid,Madrid,Comunidad de Madrid
+CUST-0108,28070,Bilbao,Bilbao,Pa’s Vasco
+CUST-0109,52049,León,León,Castilla y León
+CUST-0110,20834,Utebo,Zaragoza,Aragón
+CUST-0111,12991,Burgos,Burgos,Castilla y León
+CUST-0112,50593,Bilbao,Bilbao,Pa’s Vasco
+CUST-0113,47016,Valladolid,Valladolid,Castilla y León
+CUST-0114,30008,Murcia,Murcia,Región de Murcia
+CUST-0115,29242,Salamanca,Salamanca,Castilla y León
+CUST-0116,50613,Torrent,Valencia,Comunitat Valenciana
+CUST-0117,22022,Coruña,Coruña,Galicia
+CUST-0118,48988,Salamanca,Salamanca,Castilla y León
+CUST-0119,47007,Valladolid,Valladolid,Castilla y León
+CUST-0120,28070,Madrid,Madrid,Comunidad de Madrid
+CUST-0121,19225,Alcalá de Henares,Madrid,Comunidad de Madrid
+CUST-0122,30008,Murcia,Murcia,Región de Murcia
+CUST-0123,29005,Málaga,Málaga,Andalucía
+CUST-0124,26885,Utebo,Zaragoza,Aragón
+CUST-0125,36410,Lugo,Lugo,Galicia
+CUST-0126,34719,Salamanca,Salamanca,Castilla y León
+CUST-0127,41386,Bilbao,Bilbao,Pa’s Vasco
+CUST-0128,41336,Cádiz,Cádiz,Andalucía
+CUST-0129,26523,Bilbao,Bilbao,Pa’s Vasco
+CUST-0130,47015,Valladolid,Valladolid,Castilla y León
+CUST-0131,44008,Teruel,Teruel,Aragón
+CUST-0132,30121,Estepona,Málaga,Andalucía
+CUST-0133,18015,Granada,Granada,Andalucía
+CUST-0134,38019,Burgos,Burgos,Castilla y León
+CUST-0135,25170,Lugo,Lugo,Galicia
+CUST-0136,41180,Salamanca,Salamanca,Castilla y León
+CUST-0137,14457,Burgos,Burgos,Castilla y León
+CUST-0138,47011,Valladolid,Valladolid,Castilla y León
+CUST-0139,22502,Badalona,Barcelona,Cataluña
+CUST-0140,48579,Utebo,Zaragoza,Aragón
+CUST-0141,52386,Alcalá de Henares,Madrid,Comunidad de Madrid
+CUST-0142,50017,Zaragoza,Zaragoza,Aragón
+CUST-0143,18014,Granada,Granada,Andalucía
+CUST-0144,26802,Dos Hermanas,Sevilla,Andalucía
+CUST-0145,18399,Almería,Almería,Andalucía
+CUST-0146,15546,Almería,Almería,Andalucía
+CUST-0147,33755,Dos Hermanas,Sevilla,Andalucía
+CUST-0148,14806,Gandía,Valencia,Comunitat Valenciana
+CUST-0149,31581,Gandía,Valencia,Comunitat Valenciana
+CUST-0150,35024,Coruña,Coruña,Galicia
+CUST-0151,40172,Alcalá de Henares,Madrid,Comunidad de Madrid
+CUST-0152,44002,Teruel,Teruel,Aragón
+CUST-0153,12692,Calatayud,Zaragoza,Aragón
+CUST-0154,22935,León,León,Castilla y León
+CUST-0155,10590,Almería,Almería,Andalucía
+CUST-0156,44001,Teruel,Teruel,Aragón
+CUST-0157,43987,Burgos,Burgos,Castilla y León
+CUST-0158,50699,Alcalá de Guadaira,Sevilla,Andalucía
+CUST-0159,20034,León,León,Castilla y León
+CUST-0160,42425,Utebo,Zaragoza,Aragón
+CUST-0161,18972,Almería,Almería,Andalucía
+CUST-0162,44007,Teruel,Teruel,Aragón
+CUST-0163,47004,Valladolid,Valladolid,Castilla y León
+CUST-0164,18001,Granada,Granada,Andalucía
+CUST-0165,47008,Valladolid,Valladolid,Castilla y León
+CUST-0166,49281,Coruña,Coruña,Galicia
+CUST-0167,44004,Teruel,Teruel,Aragón
+CUST-0168,27508,Burgos,Burgos,Castilla y León
+CUST-0169,47888,Bilbao,Bilbao,Pa’s Vasco
+CUST-0170,39947,Alcalá de Guadaira,Sevilla,Andalucía
+CUST-0171,32985,Móstoles,Madrid,Comunidad de Madrid
+CUST-0172,18019,Granada,Granada,Andalucía
+CUST-0173,37618,Móstoles,Madrid,Comunidad de Madrid
+CUST-0174,30959,Estepona,Málaga,Andalucía
+CUST-0175,21868,Almería,Almería,Andalucía
+CUST-0176,18310,Burgos,Burgos,Castilla y León
+CUST-0177,47015,Valladolid,Valladolid,Castilla y León
+CUST-0178,34754,Salamanca,Salamanca,Castilla y León
+CUST-0179,27749,León,León,Castilla y León
+CUST-0180,43636,León,León,Castilla y León
+CUST-0181,42677,Burgos,Burgos,Castilla y León
+CUST-0182,10886,Burgos,Burgos,Castilla y León
+CUST-0183,14259,Almería,Almería,Andalucía
+CUST-0184,46606,Hospitalet de Llobregat,Barcelona,Cataluña
+CUST-0185,30010,Murcia,Murcia,Región de Murcia
+CUST-0186,33091,Coruña,Coruña,Galicia
+CUST-0187,46011,Valencia,Valencia,Comunitat Valenciana
+CUST-0188,30009,Murcia,Murcia,Región de Murcia
+CUST-0189,40124,Lugo,Lugo,Galicia
+CUST-0190,46044,Almería,Almería,Andalucía
+CUST-0191,33883,Almería,Almería,Andalucía
+CUST-0192,45374,Móstoles,Madrid,Comunidad de Madrid
+CUST-0193,41005,Sevilla,Sevilla,Andalucía
+CUST-0194,46007,Valencia,Valencia,Comunitat Valenciana
+CUST-0195,13154,Badalona,Barcelona,Cataluña
+CUST-0196,18002,Granada,Granada,Andalucía
+CUST-0197,48295,Coruña,Coruña,Galicia
+CUST-0198,20992,Móstoles,Madrid,Comunidad de Madrid
+CUST-0199,23329,León,León,Castilla y León
+CUST-0200,30010,Murcia,Murcia,Región de Murcia
+CUST-0201,44001,Teruel,Teruel,Aragón
