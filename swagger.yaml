@@ -1,0 +1,766 @@
+openapi: 3.0.0
+info:
+  title: API Retail KPIs
+  description: API REST para análisis de KPIs y gestión CRUD de un sistema retail.
+  version: 1.0.0
+servers:
+  - url: http://127.0.0.1:5000
+
+tags:
+  - name: KPIs
+    description: Endpoints para indicadores clave de rendimiento
+  - name: Clientes
+    description: Gestión de clientes
+  - name: Pedidos
+    description: Gestión de pedidos
+  - name: Productos
+    description: Gestión de productos
+  - name: Promociones
+    description: Gestión de promociones
+  - name: Ventas
+    description: Gestión de ventas
+
+paths:
+  /kpi/total_ventas:
+    get:
+      tags: [KPIs]
+      summary: Ventas Totales
+      responses:
+        "200":
+          description: OK
+  /kpi/total_devoluciones:
+    get:
+      tags: [KPIs]
+      summary: Total de devoluciones
+      responses:
+        "200":
+          description: OK
+  /kpi/promocion_vs_no/{year}:
+    get:
+      tags: [KPIs]
+      summary: Promoción vs No Promoción
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_mes/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas por Mes
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/devoluciones_por_mes/{year}:
+    get:
+      tags: [KPIs]
+      summary: Devoluciones por mes
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_provincia:
+    get:
+      tags: [KPIs]
+      summary: Ventas por provincia
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_marca/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas por marca por año
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_categoria/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas por categoría por año
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_seccion/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas por sección por año
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_netas:
+    get:
+      tags: [KPIs]
+      summary: Ventas netas
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_con_y_sin_promocion:
+    get:
+      tags: [KPIs]
+      summary: Ventas con y sin promoción
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_con_vs_sin_promo_por_mes/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas con vs sin promo por mes
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/devoluciones_por_seccion/{year}:
+    get:
+      tags: [KPIs]
+      summary: Devoluciones por sección
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ticket_medio:
+    get:
+      tags: [KPIs]
+      summary: Ticket medio
+      responses:
+        "200":
+          description: OK
+  /kpi/clientes_unicos:
+    get:
+      tags: [KPIs]
+      summary: Clientes únicos
+      responses:
+        "200":
+          description: OK
+  /kpi/clientes_por_comunidad/{year}:
+    get:
+      tags: [KPIs]
+      summary: Clientes por comunidad
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/margen_bruto:
+    get:
+      tags: [KPIs]
+      summary: Margen bruto total
+      responses:
+        "200":
+          description: OK
+  /kpi/margen_bruto/{year}:
+    get:
+      tags: [KPIs]
+      summary: Margen bruto por año
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ratio_devoluciones:
+    get:
+      tags: [KPIs]
+      summary: Ratio de devoluciones
+      responses:
+        "200":
+          description: OK
+  /kpi/porcentaje_con_promocion/{year}:
+    get:
+      tags: [KPIs]
+      summary: Porcentaje con promoción
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_interanuales:
+    get:
+      tags: [KPIs]
+      summary: Ventas interanuales
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_dia_semana/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas por día semana
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_franja/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas por franja horaria
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_promo_vs_no/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas promo vs no
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/clientes_nuevos_vs_recurrentes/{year}:
+    get:
+      tags: [KPIs]
+      summary: Clientes nuevos vs recurrentes
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/frecuencia_promedio/{year}:
+    get:
+      tags: [KPIs]
+      summary: Frecuencia promedio
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ticket_medio_por_cliente/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ticket medio por cliente
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/clv_estimado:
+    get:
+      tags: [KPIs]
+      summary: CLV estimado
+      responses:
+        "200":
+          description: OK
+  /kpi/clientes_por_provincia:
+    get:
+      tags: [KPIs]
+      summary: Clientes por provincia
+      responses:
+        "200":
+          description: OK
+  /kpi/clientes_por_seccion:
+    get:
+      tags: [KPIs]
+      summary: Clientes por sección
+      responses:
+        "200":
+          description: OK
+  /kpi/top_productos/{year}:
+    get:
+      tags: [KPIs]
+      summary: Top productos por año
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/productos_mas_devueltos/{year}:
+    get:
+      tags: [KPIs]
+      summary: Productos más devueltos
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/rentabilidad_categoria/{year}:
+    get:
+      tags: [KPIs]
+      summary: Rentabilidad por categoría
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_por_comunidad:
+    get:
+      tags: [KPIs]
+      summary: Ventas por comunidad
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_vs_devoluciones_provincia/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas vs devoluciones por provincia
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_vs_devoluciones_comunidad/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ventas vs devoluciones por comunidad
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/rotacion_inventario_producto:
+    get:
+      tags: [KPIs]
+      summary: Rotación inventario producto
+      responses:
+        "200":
+          description: OK
+  /kpi/rotacion_inventario_categoria/{year}:
+    get:
+      tags: [KPIs]
+      summary: Rotación inventario categoría
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/dias_promedio_inventario:
+    get:
+      tags: [KPIs]
+      summary: Días promedio inventario
+      responses:
+        "200":
+          description: OK
+  /kpi/ruptura_stock:
+    get:
+      tags: [KPIs]
+      summary: Ruptura de stock
+      responses:
+        "200":
+          description: OK
+  /kpi/ratio_conversion_promos/{year}:
+    get:
+      tags: [KPIs]
+      summary: Ratio conversión promociones
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/evolucion_promos/{year}:
+    get:
+      tags: [KPIs]
+      summary: Evolución de promociones
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/rentabilidad_promos/{year}:
+    get:
+      tags: [KPIs]
+      summary: Rentabilidad promociones
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_resumen_anual/{year}:
+    get:
+      tags: [KPIs]
+      summary: Resumen ventas anual
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+  /kpi/ventas_resumen_mensual/{year}/{mes}:
+    get:
+      tags: [KPIs]
+      summary: Resumen ventas mensual
+      parameters:
+        - in: path
+          name: year
+          required: true
+          schema:
+            type: integer
+        - in: path
+          name: mes
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: OK
+
+  /customers:
+    get:
+      tags: [Clientes]
+      summary: Listar clientes
+      responses:
+        "200":
+          description: Lista clientes
+    post:
+      tags: [Clientes]
+      summary: Crear cliente
+      responses:
+        "201":
+          description: Cliente creado
+  /customers/{id}:
+    get:
+      tags: [Clientes]
+      summary: Obtener cliente
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Cliente encontrado
+    put:
+      tags: [Clientes]
+      summary: Actualizar cliente
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Cliente actualizado
+    delete:
+      tags: [Clientes]
+      summary: Eliminar cliente
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Cliente eliminado
+
+  /orders:
+    get:
+      tags: [Pedidos]
+      summary: Listar pedidos
+      responses:
+        "200":
+          description: Lista pedidos
+    post:
+      tags: [Pedidos]
+      summary: Crear pedido
+      responses:
+        "201":
+          description: Pedido creado
+  /orders/{id}:
+    get:
+      tags: [Pedidos]
+      summary: Obtener pedido
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Pedido encontrado
+    put:
+      tags: [Pedidos]
+      summary: Actualizar pedido
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Pedido actualizado
+    delete:
+      tags: [Pedidos]
+      summary: Eliminar pedido
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Pedido eliminado
+
+  /products:
+    get:
+      tags: [Productos]
+      summary: Listar productos
+      responses:
+        "200":
+          description: Lista productos
+    post:
+      tags: [Productos]
+      summary: Crear producto
+      responses:
+        "201":
+          description: Producto creado
+  /products/{id}:
+    get:
+      tags: [Productos]
+      summary: Obtener producto
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Producto encontrado
+    put:
+      tags: [Productos]
+      summary: Actualizar producto
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Producto actualizado
+    delete:
+      tags: [Productos]
+      summary: Eliminar producto
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Producto eliminado
+
+  /promotions:
+    get:
+      tags: [Promociones]
+      summary: Listar promociones
+      responses:
+        "200":
+          description: Lista promociones
+    post:
+      tags: [Promociones]
+      summary: Crear promoción
+      responses:
+        "201":
+          description: Promoción creada
+  /promotions/{id}:
+    get:
+      tags: [Promociones]
+      summary: Obtener promoción
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Promoción encontrada
+    put:
+      tags: [Promociones]
+      summary: Actualizar promoción
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Promoción actualizada
+    delete:
+      tags: [Promociones]
+      summary: Eliminar promoción
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Promoción eliminada
+
+  /ventas:
+    get:
+      tags: [Ventas]
+      summary: Listar ventas
+      responses:
+        "200":
+          description: Lista ventas
+    post:
+      tags: [Ventas]
+      summary: Crear venta
+      responses:
+        "201":
+          description: Venta creada
+  /ventas/{id}:
+    get:
+      tags: [Ventas]
+      summary: Obtener venta
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Venta encontrada
+    put:
+      tags: [Ventas]
+      summary: Actualizar venta
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Venta actualizada
+    delete:
+      tags: [Ventas]
+      summary: Eliminar venta
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Venta eliminada
